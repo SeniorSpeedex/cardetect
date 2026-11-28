@@ -1,63 +1,81 @@
-## Система видеоконтроля транспорта
-# Это веб-приложение для автоматического распознавания транспортных средств перед шлагбаумом в видеофайлах.
+# Vehicle Detection and Video Monitoring System
 
-# Основные возможности
-## Распознавание различных видов транспорта: автомобили, грузовики, автобусы, мотоциклы и прочее
+A web-based application for automatic vehicle detection and classification in video footage recorded near a checkpoint or barrier gate.
 
-## Поддержка видеофайлов форматов MP4 
+The application uses TensorFlow.js and the COCO-SSD object detection model to identify vehicles, display detection results, and visualize the video analysis process directly in the browser.
 
-## Обработка больших видеофайлов (до 2 ГБ)
+## Features
 
-## Режим реального времени с визуализацией результатов
+- **Vehicle Detection:** Recognizes different types of vehicles, including cars, trucks, buses, and motorcycles.
+- **MP4 Video Support:** Upload and analyze MP4 video files.
+- **Large File Support:** Supports video files up to 2 GB.
+- **Real-Time Visualization:** Displays detection results as the video is processed.
+- **Detection Bounding Boxes:** Highlights recognized vehicles with red bounding boxes.
+- **Confidence Scores:** Displays the predicted vehicle class and detection confidence.
+- **Playback Controls:** Start, pause, and reset the analysis process.
+- **Progress Tracking:** A progress bar indicates the current position in the video.
 
-## Управление процессом анализа (старт, пауза, сброс)
+## How It Works
 
-# Как использовать
-## Загрузите видеофайл
+1. Upload an MP4 video file.
+2. Click **Start Analysis** to begin processing.
+3. Watch the video as the application detects vehicles.
+4. View bounding boxes around detected objects, along with their predicted classes and confidence scores.
+5. Use the playback controls to pause or reset the analysis.
 
-## Нажмите кнопку "Выбрать видеофайл"
+### Detection Visualization
 
-## Выберите видео в формате MP4 (до 2 ГБ)
+Detected vehicles are highlighted with red bounding boxes. Each box displays:
+- The predicted vehicle category.
+- The model's confidence score.
 
-## Запустите анализ
+The progress bar tracks the current position in the video.
 
-## Нажмите кнопку "Запуск анализа"
+## Technology Stack
 
-## Наблюдайте за процессом распознавания в реальном времени
+| Technology | Purpose |
+|---|---|
+| **TensorFlow.js** | Machine learning inference in the browser |
+| **COCO-SSD** | Pre-trained object detection model |
+| **HTML5 Video API** | Video loading and playback |
+| **Canvas API** | Rendering detection results and bounding boxes |
 
-## Управляйте процессом
+## Requirements
 
-## Используйте кнопку "Пауза" для временной остановки
+- A modern web browser:
+  - Google Chrome
+  - Microsoft Edge
+  - Mozilla Firefox
+- Internet connection to load the machine learning models.
+- A device with sufficient processing power for video analysis.
 
-## Для сброса результатов нажмите "Сбросить"
+## Usage
 
-# Просматривайте результаты:
+1. Open the web application.
+2. Click **Choose Video File**.
+3. Select an MP4 video (up to 2 GB).
+4. Click **Start Analysis**.
+5. Observe the vehicle detection results.
+6. Use **Pause** to temporarily stop the analysis.
+7. Click **Reset** to clear the current results and restart.
 
-## Распознанный транспорт выделяется красными рамками
+## Additional Challenge: The Tourist Problem
 
-## Над рамкой отображается тип транспорта и точность распознавания
+**Problem:** A tent is located at the North Pole. A traveler moves south, then east, and finally north, returning to the starting point.
 
-## Прогресс-бар показывает текущее положение в видео
+**Solution:** The tent is located at the geographic North Pole (90° N).
 
-# Технические требования
-## Браузер: Google Chrome, Microsoft Edge или Firefox
+At the North Pole, every direction leads south. Therefore, after moving south, east, and then north by the appropriate distances, the traveler can return to the starting point.
 
-## Доступ в интернет (для загрузки моделей распознавания)
+## Limitations
 
-## Устройство с достаточной производительностью для обработки видео
+- Detection accuracy depends on video quality, lighting conditions, camera angle, and object visibility.
+- The application relies on the COCO-SSD model, so detection performance is limited by the model's supported object categories and capabilities.
+- Video processing performance depends on the hardware and browser environment.
+- An internet connection is required to load the detection models.
 
-# Решение дополнительных задач
-## Задача 2 (Турист)
-Палатка находится на Северном полюсе (90° северной широты).
-Объяснение: На Северном полюсе все направления - юг. После движения на юг, восток и север из полюса возвращаешься в исходную точку.
+## Project Goals
 
+The project demonstrates the practical application of browser-based machine learning and computer vision for automated vehicle monitoring.
 
-# Технологии
-## TensorFlow.js
-## Модель COCO-SSD
-## HTML5 Video API
-## Canvas API
-
-# Ограничениe
-
-## Точность распознавания зависит от качества видео и условий съемки
+It combines object detection, video processing, and interactive visualization in a web application without requiring a separate desktop application.
