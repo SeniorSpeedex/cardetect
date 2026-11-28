@@ -59,14 +59,6 @@ The progress bar tracks the current position in the video.
 6. Use **Pause** to temporarily stop the analysis.
 7. Click **Reset** to clear the current results and restart.
 
-## Additional Challenge: The Tourist Problem
-
-**Problem:** A tent is located at the North Pole. A traveler moves south, then east, and finally north, returning to the starting point.
-
-**Solution:** The tent is located at the geographic North Pole (90° N).
-
-At the North Pole, every direction leads south. Therefore, after moving south, east, and then north by the appropriate distances, the traveler can return to the starting point.
-
 ## Limitations
 
 - Detection accuracy depends on video quality, lighting conditions, camera angle, and object visibility.
